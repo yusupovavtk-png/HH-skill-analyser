@@ -25,7 +25,6 @@
 ### 1.4 References
 - ISO/IEC/IEEE 29148:2018
 - ESCO (European Skills, Competences, Qualifications and Occupations)
-- O*NET OnLine
 - hh.ru (условия использования)
 
 ### 1.5 Overview
