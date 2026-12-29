@@ -34,7 +34,6 @@
 ### 1.4 Ссылки
 - ISO/IEC/IEEE 29148:2018 — стандарт на спецификации требований.
 - ESCO — European Skills, Competences, Qualifications and Occupations.
-- O*NET OnLine.
 - Условия использования hh.ru.
 
 ---
